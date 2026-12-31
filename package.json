@@ -1,17 +1,19 @@
 {
   "name": "formlab-studio",
-  "description": "FormLab 4.0 · 整机造型推导、两阶段盲评与经验迁移",
+  "description": "FormLab 4.1 · 同一概念的多种整机推导、评审学习与对照验证",
   "engines": {
     "node": ">=20"
   },
   "private": true,
-  "version": "4.0.0",
+  "version": "4.1.0",
   "scripts": {
     "start": "node server32.js",
-    "build": "node src/v32/build.js && node src/v4/build.js",
+    "build": "node src/v32/build.js && node src/v4/build.js && node src/v41/build.js",
     "test": "node --test",
     "formlab": "node src/v32/cli.js",
     "whole": "node src/v4/cli.js",
-    "build:whole": "node src/v4/build.js"
+    "build:whole": "node src/v4/build.js",
+    "lab": "node src/v41/cli.js",
+    "build:lab": "node src/v41/build.js"
   }
 }
