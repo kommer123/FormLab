@@ -1,0 +1,413 @@
+[
+  {
+    "id": "R01",
+    "title": "自清洁垃圾桶 · 让外形提示操作",
+    "source": "Cila（2013），第 79–80 页表 4.1，第 83 页方案访谈",
+    "url": "https://repository.tudelft.nl/file/File_d25fe936-a51e-44dc-9036-2e09afaf011f",
+    "finding": "面对自清洁功能，有人借肥皂外形暗示洁净，也有人借雨刷的工作方式。另一位设计者选择螺纹，以桶身螺旋形提示使用者转动桶体排出垃圾。",
+    "lesson": "先确认真实动作，再比较有无方向性折边时，操作者能否说出第一步该怎么做。",
+    "principles": [
+      "C2",
+      "H6",
+      "H7"
+    ],
+    "boundary": "这是不同设计者的构思对照，未检验清洁效果。示例设备没有旋转操作就不能照搬螺纹。",
+    "ref": 3
+  },
+  {
+    "id": "R02",
+    "title": "公交候车亭 · 风塑曲面与自由拼组",
+    "source": "Cila（2013），第 36、39–42 页，图 2.3c、2.5b",
+    "url": "https://repository.tudelft.nl/file/File_d25fe936-a51e-44dc-9036-2e09afaf011f",
+    "finding": "为传达轻盈，一份候车亭草图取沙丘随风改变的特征，把亭面处理成连续起伏的自由形。另一份借积木玩法，让候车者重新组合小单元。",
+    "lesson": "比较一片连续上扬的檐底与分段轻薄单元，固定檐口边界，分别评价轻盈和完整感。",
+    "principles": [
+      "E3",
+      "C6",
+      "G7"
+    ],
+    "boundary": "两份学生草图体现不同的轻盈解释，不能据此判断实际受风变形或公众接受度。",
+    "ref": 3
+  },
+  {
+    "id": "R03",
+    "title": "吸尘器 · 力量感落在移动部件",
+    "source": "Cila（2013），第 53–57 页图 3.4，第 60–63 页表 3.2–3.3、图 3.6",
+    "url": "https://repository.tudelft.nl/file/File_d25fe936-a51e-44dc-9036-2e09afaf011f",
+    "finding": "力量感任务中龙卷风最常获选。选坦克的三位参与者都将履带形态转到轮部，第三幅草图又把炮塔的形态及运动对应到吸尘软管。",
+    "lesson": "同一力量意象，分别落在底部承托轮廓与活动部件连接处，比较哪种更符合实际动作。",
+    "principles": [
+      "A4",
+      "F8",
+      "J5"
+    ],
+    "boundary": "研究记录了设计者的来源选择和草图，没有证明用户会感知更大的吸力。",
+    "ref": 3
+  },
+  {
+    "id": "R04",
+    "title": "帐篷茶壶 · 保留折面还是保留缝线",
+    "source": "Cila（2013），第 93–95 页工作坊，第 99–102 页图 5.6a 及讨论",
+    "url": "https://repository.tudelft.nl/file/File_d25fe936-a51e-44dc-9036-2e09afaf011f",
+    "finding": "围绕冒险体验，一名学生把帐篷转成四稿。其中一稿把卷边和缝线一并复制到帐篷形壶身，另一稿只提取棱面组织体块，还有一稿仅保留缝线装饰。",
+    "lesson": "固定门洞与檐线，比较折面实际改变截面和仅在表面添线两案，去掉名称再问感受。",
+    "principles": [
+      "E5",
+      "F5",
+      "I8"
+    ],
+    "boundary": "作者对四稿的解释与工作坊自评不能代替目标用户的审美判断和倾倒试验。",
+    "ref": 3
+  },
+  {
+    "id": "R05",
+    "title": "塔形 U 盘 · 分离轮廓和表面细节",
+    "source": "Cila（2013），第 115–119 页，图 6.3 上半组、图 6.4–6.5",
+    "url": "https://repository.tudelft.nl/file/File_d25fe936-a51e-44dc-9036-2e09afaf011f",
+    "finding": "为表达数据受到守护，研究者选用塔楼，交叉改变来源特征数量与细节丰富度，形成九稿。图中可见筒身、凸出塔冠和垛口的取舍，以及由砖纹到光面的变化。",
+    "lesson": "把外层保护肩的有无与表面分缝多少分成两项变量，交叉比较保护感和偏好。",
+    "principles": [
+      "D6",
+      "I7",
+      "G3"
+    ],
+    "boundary": "研究测量图像美感和来源辨认，未证明保护感提高，更不能代表数据安全性能。",
+    "ref": 3
+  },
+  {
+    "id": "R06",
+    "title": "成长型自行车 · 模块思路与车架固着",
+    "source": "Vasconcelos 等（2017），作者稿第 5–8 页图 1、第 11–14 页表 3–4",
+    "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/6cd62cf5-a602-48f2-95ed-38a9f61f5644/content",
+    "finding": "为减少成长中反复换车，示例以可替换部件、套接车架等适应身高。鼓励借用的组复用了更多具体结构，各提示组采用模块化概念的比例却无显著差异。",
+    "lesson": "先只给可替换原则，再提供完整样例，分别计数沿用的拆装关系和照搬的外轮廓。",
+    "principles": [
+      "J8",
+      "J3",
+      "G7"
+    ],
+    "boundary": "短时工科学生实验研究的是设计固着，没有证明哪种车架更美或更可靠。",
+    "ref": 5
+  },
+  {
+    "id": "R07",
+    "title": "OXO Brew 紧凑冷萃壶",
+    "source": "Smart Design · Compact Cold Brew Coffee Maker · Inspired by iconic urban architecture、Playful interactions、Compact size. Big flavor.",
+    "url": "https://smartdesignworldwide.com/projects/compact-cold-brewer/",
+    "finding": "团队以纽约水塔为参考，先用多件泡沫模型调整比例，再用中空原型检查比例对风味、澄清度和浓度的影响。滤壶与玻璃壶叠合排液时构成沙漏轮廓，收纳时可套放。",
+    "lesson": "让两件独立模块在工作时形成共同的收腰轮廓，再用实样检查合拢后操作净空是否足够。",
+    "principles": [
+      "A3",
+      "D8",
+      "J3"
+    ],
+    "boundary": "设计方记录了模型顺序和功能检查，未公开各比例样本或偏好评分。"
+  },
+  {
+    "id": "R08",
+    "title": "Boom Overture 客舱原型",
+    "source": "IDEO · The future of air travel · 检索 full-scale mockup 与 augmented windows",
+    "url": "https://www.ideo.com/case-study/boom-supersonic",
+    "finding": "为判断异形机身内的乘坐体验，团队用胶合板和泡沫芯板搭建等大舱体，比较座椅排布、厨房和盥洗室的尺寸与位置。邀请潜在旅客体验后，细化了舷窗、天窗和娱乐屏幕等。",
+    "lesson": "保持实际入口与控制器位置不变，搭建等大侧壁的两档围合深度，从不同身高检查压迫感与可见区域。",
+    "principles": [
+      "B4",
+      "B8",
+      "H6"
+    ],
+    "boundary": "公开的是航空舱内体验原型，迁移的是全尺寸比较方法，未据此推断示例设备的合适净距。"
+  },
+  {
+    "id": "R09",
+    "title": "Hasbro Nano-mals 掌上互动玩具",
+    "source": "IDEO · Inventing a nurturing digital fidget toy · 检索 clay prototype 和 squishy ears",
+    "url": "https://www.ideo.com/case-study/hasbro",
+    "finding": "为提供无屏的互动体验，团队先做可单手把玩的振动圆角方形黏土原型，后续加上活动四肢、灯光与声音。成品将揉耳朵、按鼻子等动作分别映射到不同反馈。",
+    "lesson": "保留原有控制件，用两种邻接饰面起伏提示手指方向，在不通电样件上比较首次定位是否准确。",
+    "principles": [
+      "H5",
+      "H8",
+      "E7"
+    ],
+    "boundary": "设计方描述了迭代和定性调研，未单独检验圆角、触觉和灯光各自的贡献。"
+  },
+  {
+    "id": "R10",
+    "title": "Herman Miller Aeron 办公椅",
+    "source": "Herman Miller · Aeron Chair Design Story · 时间轴 1987、1994、2016",
+    "url": "https://www.hermanmiller.com/products/seating/office-chairs/aeron-chair/design-story/",
+    "finding": "早期 Sarah Chair 试用弹性织物内悬挂。1994 年 Aeron 直接外露可多向变形的 Pellicle 网面，省去常见的软包覆层。2016 年改款进一步将座面和靠背各分成四个张力区。",
+    "lesson": "固定边界，比较连续表面下的分区起伏与外露拼接。只迁移受约束的形态关系，检验整体感。",
+    "principles": [
+      "I1",
+      "I8",
+      "G5",
+      "D1"
+    ],
+    "boundary": "品牌时间轴能说明材料与分区的演化，不能将织物张力直接换算成金属外饰参数。"
+  },
+  {
+    "id": "R11",
+    "title": "Whipsaw Binbot 模块化配送机器人",
+    "source": "Whipsaw · Binbot Modular Last-Mile Delivery System · Approachable, not anthropomorphic、The lift is the interaction",
+    "url": "https://www.whipsaw.com/work/modular-last-mile-delivery-system",
+    "finding": "设计团队把容器与运载机分开，底盘围住箱体以保持低姿态。为获得亲和感，他们放弃脸和眼睛造型，用圆角及环绕机身的连续黑色罩面收纳相机与传感器。",
+    "lesson": "保持真实感测窗口无遮挡，对比零散独立框与连续外饰基准，再分别询问亲和感和功能识别度。",
+    "principles": [
+      "C5",
+      "J6",
+      "I5"
+    ],
+    "boundary": "该项目是设计公司的方案说明，低姿态带来亲和感属于设计意图，未见独立用户验证。"
+  },
+  {
+    "id": "R12",
+    "title": "PacBio Revio 设备外观",
+    "source": "Whipsaw · PacBio Revio Sequencing System · 开篇、Premium finishes befit for a state-of-the-art sequencing platform",
+    "url": "https://www.whipsaw.com/work/revio-sequencing-system",
+    "finding": "团队希望设备传达精密感，将内部分成受序列图启发的三个竖向色块，并把显示整合进齐平滑门。门面使用整片背涂玻璃，通风格栅采用受性能车启发的编织金属丝。",
+    "lesson": "不移动显示区及玻璃，比较齐平饰框与分层饰框，分别检查远处的连续感和近看的功能辨认。",
+    "principles": [
+      "F5",
+      "I4",
+      "I7"
+    ],
+    "boundary": "设计方给出造型意图和材料选择，无法从案例区分分区、材质与齐平处理各自的感知效应。"
+  },
+  {
+    "id": "R13",
+    "title": "Rise 折叠手杖",
+    "source": "Whipsaw · Rise Folding Cane · One fold, one motion、A handle that works with you、Light to carry, strong where it counts",
+    "url": "https://www.whipsaw.com/work/rise-cane",
+    "finding": "团队用单处关节对折手杖，杖脚吸附到握柄下方。弯曲手柄既考虑支撑方向，也让合起的手杖能挂在桌边。杆径则按设计方所述，在满足安全要求后尽量缩小。",
+    "lesson": "先画出工作和收纳两种状态的接触边界，比较一条共用曲边与额外挂件对净空和整洁度的影响。",
+    "principles": [
+      "G2",
+      "H6",
+      "A8"
+    ],
+    "boundary": "单一手柄兼顾两种状态有实物依据。安全标准与尺寸均属该手杖，不能沿用到其他设备。"
+  },
+  {
+    "id": "R14",
+    "title": "Uber Driver Beacon 车载识别器",
+    "source": "Whipsaw · Uber Driver Beacon · 检索 U-shaped light，见 Rider Reminders、Smoother Pickups",
+    "url": "https://www.whipsaw.com/work/uber-driver-beacon",
+    "finding": "为帮助乘客找到车辆，外向的 U 形灯光绕至侧面，支持配色与闪烁。面对车内的背面则采用 LED 点阵显示乘客提示。两个观察方向承担不同的信息任务。",
+    "lesson": "分开检查远处和接近时的信息任务。固定主体，只在靠近的观察方向试一处能显露侧壁的短回折。",
+    "principles": [
+      "I5",
+      "H4",
+      "H8",
+      "H1"
+    ],
+    "boundary": "原文说明了两面的设计分工，未报告不同角度或照明下的实际辨认率。"
+  },
+  {
+    "id": "R15",
+    "title": "Orea Adventure Crib 旅行婴儿床",
+    "source": "Whipsaw · Orea Adventure Crib · Strong where it counts、Easy to deploy",
+    "url": "https://www.whipsaw.com/work/adventure-crib",
+    "finding": "团队指出传统伸缩架偏重或笨大，完全拆散又会增加组装负担。Orea 改为两端折叠，横向管件按既定顺序卡入定位，并利用张拉结构保持织物绷紧。",
+    "lesson": "在相同安装界面比较少数相连组件与分散小件，模拟开合并记录操作次序误判、零件数和占地。",
+    "principles": [
+      "H7",
+      "J2",
+      "J8"
+    ],
+    "boundary": "记录支持对折叠方式及装配顺序的比较，不能推断该机构适合大型设备或户外长期使用。"
+  },
+  {
+    "id": "R16",
+    "title": "普力马改型｜三种感受共同选一条侧影",
+    "source": "胡伟峰等 · 2009，第 498–499 页，图 4",
+    "url": "https://www.cmemo.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=1229",
+    "finding": "复用模具的要求锁定了车顶、挡风玻璃、A 柱与前后门。研究者以 3° 为间隔绘制七种引擎盖侧影，结合二十人的评价，选约 18° 再细修，以兼顾居家、灵巧与流畅。",
+    "lesson": "保留既有边界，只旋转一条局部特征线。分别评价三项感受，选取三者可兼顾的区间。",
+    "principles": [
+      "I8",
+      "C2"
+    ],
+    "boundary": "18° 只适用于该车型的拟合结果，其他尺度与观察位置需要重新采样。",
+    "ref": 9
+  },
+  {
+    "id": "R17",
+    "title": "奔驰前脸｜同一格栅放进不同组合",
+    "source": "徐江等 · 2013，第 2613–2615 页，图 5–8、12–13",
+    "url": "https://www.cmemo.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=4258",
+    "finding": "研究者整理三十款奔驰前脸。较疏横条、大圆标、双折机盖棱线与分离灯组的组合被解释为动感，较密横条、小圆标、弧形棱线与一体灯组的组合则被解释为沉稳。",
+    "lesson": "先比较两组格栅与灯具组合，再只交换格栅。看沉稳感是否随格栅改变，或取决于组合。",
+    "principles": [
+      "G3",
+      "A1",
+      "F8"
+    ],
+    "boundary": "文献分析了既有车型中的特征共现，不能单独归因于横条的间距。",
+    "ref": 8
+  },
+  {
+    "id": "R18",
+    "title": "两厢车侧影｜保留人工深化的选择权",
+    "source": "景春晖、赵江洪 · 2014，第 1518、1521–1523 页，图 1、10–14",
+    "url": "https://www.cmemo.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=4727",
+    "finding": "研究者用八个锚点和七个曲率控制点表达侧影，加入几何、人机与品牌约束。迭代十二代得到四十八个新方案，从中筛出八个高分候选，再由设计师选一款深化成草图。",
+    "lesson": "冻结功能接口，改变轮廓控制点。让设计师从高分候选中独立选形，记录放弃其他轮廓的原因。",
+    "principles": [
+      "E2",
+      "I8"
+    ],
+    "boundary": "锚点数量由车型与轮廓表示决定。侧影评分不能验证三维过渡或工程可行性。",
+    "ref": 10
+  },
+  {
+    "id": "R19",
+    "title": "汽车格栅与灯具｜让评审直接调形",
+    "source": "郭磊等 · 2013，第 1838–1839 页，图 7–14",
+    "url": "https://www.cmemo.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=4096",
+    "finding": "作者利用前脸左右对称的关系，用十二个角点控制上下格栅、前大灯和前雾灯的轮廓。设计师先给出变形范围，用户再通过滑块调整形态并提交各项参数。",
+    "lesson": "把两侧轮廓联动，只开放一个可调角点。打乱起始位置重试，检查同一人选出的落点是否稳定。",
+    "principles": [
+      "G1",
+      "G2",
+      "I8",
+      "C1"
+    ],
+    "boundary": "论文展示了曲面变形和交互方法，没有对照试验证明界面一定提高满意度。",
+    "ref": 11
+  },
+  {
+    "id": "R20",
+    "title": "焊接机器人｜沿连续轮廓找到中间档",
+    "source": "Jiang 等 · 2025，图 7–12，表 7、8",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12749106/",
+    "finding": "研究团队把焊接机器人与参考样本等宽对齐，用八十条射线找轮廓对应点，再按五档比例混合并手工修顺。流线组中，专家和用户都把第九号排在首位，第十号排在末位。",
+    "lesson": "固定底座、光照与材质，逐档挪动同一轮廓的峰位。若评价回落，在相邻两档间继续细分。",
+    "principles": [
+      "D2",
+      "E2"
+    ],
+    "boundary": "原成图的底座和光泽也发生了变化，不能把组内排名完全归于轮廓混合比例。",
+    "ref": 12
+  },
+  {
+    "id": "R21",
+    "title": "掌上电脑｜把简洁感拆到按键与分色",
+    "source": "Lin 等 · 2012，第 3、4.1、5.3 节，表 3、8 与图 4",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3504416/",
+    "finding": "五十二人评价三十款掌上电脑的简洁度。方向键样式与色彩处理在线性模型中的偏相关较高。研究者据此重点比较方向键与分色的组合，并绘制两款追求简洁的新方案。",
+    "lesson": "固定机身，把椭圆键和直条键分别与单色、分色搭配。盲评简洁度，再检查操作区是否易找。",
+    "principles": [
+      "H2",
+      "G5",
+      "I1"
+    ],
+    "boundary": "线性模型的 R² 为 0.31，类别得分不能当作替换按键后必然产生的效果。",
+    "ref": 13
+  },
+  {
+    "id": "R22",
+    "title": "虚拟瓶形｜转动对象再做成对选择",
+    "source": "Valencia-Romero & Lugo · 2017，第 4.2 节，图 5–6、表 6",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E7E6A31AFA23C6FB5BC16DE074EC981A/S2053470117000129a.pdf/div-class-title-an-immersive-virtual-discrete-choice-experiment-for-elicitation-of-product-aesthetics-using-gestalt-principles-div.pdf",
+    "finding": "研究者改变瓶形的对称、平行和连续程度。四十二位参与者在虚拟环境中完成二十八组成对选择，可转动瓶子并靠近观察。模型估计中，曲率连续性的群体偏好系数最高。",
+    "lesson": "固定正面轮廓，只改变侧面转折的连续性。先看正面再允许转动，记录选项有无反转。",
+    "principles": [
+      "E2",
+      "G1"
+    ],
+    "boundary": "这是特定瓶形样本的偏好实验。人们选择哪款，与是否理解设计意图是两个问题。",
+    "ref": 15
+  },
+  {
+    "id": "R23",
+    "title": "荷兰列车垃圾收集｜同一洞察的不同范围",
+    "source": "Dorst & Cross · 2001，作者稿第 9–11 页，图 2",
+    "url": "https://oro.open.ac.uk/3278/1/Creativity_-_coevolution.pdf",
+    "finding": "九位设计师都想把废报纸单独收集。有人给垃圾箱加一个报纸容器，有人把报架放到乘客隔间端墙。四号设计师考虑过清运方式，最后沿用原方案，又因时间放弃与座椅整合。",
+    "lesson": "在功能位置不变的前提下，分别用单件边界与整组外壳表达分区，比较使用者会先注意哪里。",
+    "principles": [
+      "J2",
+      "A8",
+      "H7"
+    ],
+    "boundary": "口述记录说明任务范围会改变解法，未证明某种收集布置更受欢迎。",
+    "ref": 1
+  },
+  {
+    "id": "R24",
+    "title": "省力订书机｜在熟悉的形态中引入折面",
+    "source": "Jagtap · 2018，第 2231–2237 页，图 3，第 4.1.6 节",
+    "url": "https://www.designsociety.org/download-publication/40619/SHAPING+PRODUCTS%3A+DIFFERENCES+BETWEEN+EXPERT+AND+NOVICE+INDUSTRIAL+DESIGNERS",
+    "finding": "资深设计师把省力订书机的功能与语义放在机械和电动产品之间，比较自家与竞品端部的圆弧、斜切及椭圆嵌件，画出造型趋势，并思考怎样把多边形表面融入品牌传统。",
+    "lesson": "保留原型最易识别的端部轮廓，把相邻大面从连续弧面换为折面，分开评品牌识别和新鲜感。",
+    "principles": [
+      "I6",
+      "E5",
+      "F8"
+    ],
+    "boundary": "过程研究只观察了一位资深设计师与一名学生，未检验用户对最终产品的识别率。",
+    "ref": 2
+  },
+  {
+    "id": "R25",
+    "title": "沃尔沃车肩｜用视觉厚度表达保护感",
+    "source": "Karjalainen · 2002，第 9–10 页，图 5",
+    "url": "https://dl.designresearchsociety.org/cgi/viewcontent.cgi?article=2713&context=drs-conference-papers",
+    "finding": "作者以沃尔沃重复使用的车肩、V 形机盖和格栅为例，指出突出车肩让车门看起来更厚实。品牌对安全的强调因此有了能从侧面看到的线索，车肩曲线是其中一个下层要素。",
+    "lesson": "固定功能面和周围边界，只改变两侧肩部的可见宽度或位置，分别测试包覆感与可接近性。",
+    "principles": [
+      "B2",
+      "D7",
+      "A6",
+      "D6"
+    ],
+    "boundary": "研究解释的是品牌外观线索。视觉上的厚实不能证明真实抗冲击性能。",
+    "ref": 6
+  },
+  {
+    "id": "R26",
+    "title": "诺基亚 3310｜把家族辨识留给整体关系",
+    "source": "Karjalainen · 2004，摘要及正文第 5–7 页，图 3、5",
+    "url": "https://dl.designresearchsociety.org/cgi/viewcontent.cgi?article=2182&context=drs-conference-papers",
+    "finding": "研究者围绕诺基亚 3310 访谈设计师与设计经理，将个性化列为核心属性。与沃尔沃反复使用明确造型线索的策略相比，诺基亚在不同产品中更灵活地运用隐含的品牌特征。",
+    "lesson": "一组复用同款饰边，另一组只保留主从比例与分区秩序。去掉标志，测试能否被归为同一家族。",
+    "principles": [
+      "A1",
+      "I4",
+      "G5"
+    ],
+    "boundary": "这是产品组合策略的定性比较。文中没有给出 3310 可复用的具体比例或盲测结果。",
+    "ref": 7
+  },
+  {
+    "id": "R27",
+    "title": "屏幕产品工作坊｜保留意外收获与负面线索",
+    "source": "Kwon 等 · 2024，图 10、11、13 及工作坊讨论",
+    "url": "https://aodr.org/_common/do.php?a=full&b=12&bidx=3752&aidx=41430",
+    "finding": "六名大学生参与屏幕产品设计工作坊。四号参与者将曲面和多屏两个元素组合成多曲面屏方案。五号参与者也标出了像玩具、看起来容易倾倒的负面线索，作为下一轮修改依据。",
+    "lesson": "拆开屏幕数量与弯曲程度，逐一做对照。单独标注看似易倒的部位，再改变基座可见宽度。",
+    "principles": [
+      "G5",
+      "E1",
+      "A4"
+    ],
+    "boundary": "参与者对稳定感的判断未经物理试验，工作坊中的工具表现也不能代表当前模型。",
+    "ref": 16
+  },
+  {
+    "id": "R28",
+    "title": "手机设计访谈｜从多种来源选择不同感受",
+    "source": "Crilly 等 · 2009，作者稿第 14、21 页，第 3.3 节，ID14",
+    "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/c3b05f47-b523-42cc-ab6b-0df8fe8f8c06/content",
+    "finding": "手机设计师 ID14 说，客户希望用产品传达品牌的实体设计语言。谈到外观参照时，他同时提到略带怀旧感的踏板车、家用瓷器中的茶杯和卵石，把产品与自然物放入同一组来源。",
+    "lesson": "分别用瓷器的薄边和卵石的圆滑转角改同一端部。遮住参考图，先问感受，再问像什么物件。",
+    "principles": [
+      "I6",
+      "E7",
+      "D5"
+    ],
+    "boundary": "设计师提到了这些来源，但没有交代它们分别对应哪个部件。薄边与转角是迁移假设。",
+    "ref": 4
+  }
+]

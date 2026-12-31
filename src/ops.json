@@ -1,0 +1,3514 @@
+[
+  {
+    "id": "A01",
+    "name": "主板让出窄副板",
+    "p": [
+      "A1",
+      "I4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "主板靠功能侧切出一条平齐副板，外边界不动",
+    "param": "副板净宽",
+    "axis": "W",
+    "levels": [
+      0.12,
+      0.22,
+      0.32
+    ]
+  },
+  {
+    "id": "A02",
+    "name": "下实上退",
+    "p": [
+      "A4",
+      "C5",
+      "I3"
+    ],
+    "zones": [
+      "entry",
+      "base"
+    ],
+    "kind": "step",
+    "action": "下段保留原面，上段从同一横缝整体后退",
+    "param": "上段落差",
+    "axis": "D",
+    "levels": [
+      0.2,
+      0.45,
+      0.7
+    ]
+  },
+  {
+    "id": "A03",
+    "name": "错心岛面",
+    "p": [
+      "A2",
+      "H2"
+    ],
+    "zones": [
+      "control",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "饰面留一块与外缘平齐的岛面，周边等深退入，只平移岛面中心",
+    "param": "岛心横坐标",
+    "axis": "W",
+    "levels": [
+      0.38,
+      0.5,
+      0.62
+    ]
+  },
+  {
+    "id": "A04",
+    "name": "端部配重",
+    "p": [
+      "A2",
+      "A1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "在主块对端划出反向三角区，底边固定，顶点沿长边移动",
+    "param": "尖端伸入量",
+    "axis": "W",
+    "levels": [
+      0.15,
+      0.25,
+      0.4
+    ]
+  },
+  {
+    "id": "A05",
+    "name": "递退双层",
+    "p": [
+      "A3",
+      "B8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side"
+    ],
+    "kind": "step",
+    "action": "从外至内两级台面等宽，固定最内层总深，分配两级落差",
+    "param": "第一级占总深",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "A06",
+    "name": "覆片露边",
+    "p": [
+      "A3",
+      "F6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "在内退底片前布置齐平覆片，仅改变底片在端头的露出长度",
+    "param": "露边长度",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.1,
+      0.18
+    ]
+  },
+  {
+    "id": "A07",
+    "name": "桥台双足",
+    "p": [
+      "A4",
+      "B3",
+      "G1"
+    ],
+    "zones": [
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "护板下沿中段向内折，让两侧原面形成等宽支承端",
+    "param": "每端保留宽度",
+    "axis": "W",
+    "levels": [
+      0.12,
+      0.22,
+      0.32
+    ]
+  },
+  {
+    "id": "A08",
+    "name": "削薄上唇",
+    "p": [
+      "A5",
+      "D5"
+    ],
+    "zones": [
+      "entry",
+      "canopy",
+      "side"
+    ],
+    "kind": "fold",
+    "action": "保持檐口或饰条上边线，向内折出斜切带，调整正视留边高度",
+    "param": "上沿保留高度",
+    "axis": "H",
+    "levels": [
+      0.1,
+      0.18,
+      0.26
+    ]
+  },
+  {
+    "id": "A09",
+    "name": "顶部抽空线",
+    "p": [
+      "A5",
+      "B1"
+    ],
+    "zones": [
+      "entry",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "顶端开一条不贯穿的平底横槽，上下留边，槽底固定",
+    "param": "横槽可见高度",
+    "axis": "H",
+    "levels": [
+      0.04,
+      0.1,
+      0.16
+    ]
+  },
+  {
+    "id": "A10",
+    "name": "芯板嵌框",
+    "p": [
+      "A6",
+      "B4",
+      "F1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "用四边齐平外框包住内退饰芯，改变内外层级差",
+    "param": "芯板退量",
+    "axis": "D",
+    "levels": [
+      0.18,
+      0.42,
+      0.66
+    ]
+  },
+  {
+    "id": "A11",
+    "name": "双翼抱芯",
+    "p": [
+      "A6",
+      "D6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side"
+    ],
+    "kind": "fold",
+    "action": "两侧保留原面，中段饰芯内退，两片斜肩等宽连接",
+    "param": "单侧斜肩宽",
+    "axis": "W",
+    "levels": [
+      0.08,
+      0.16,
+      0.24
+    ]
+  },
+  {
+    "id": "A12",
+    "name": "折齿接合",
+    "p": [
+      "A7",
+      "F6",
+      "J2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "平齐接缝中部折出矩形舌，舌高固定，两块轮廓互补",
+    "param": "舌部横向嵌入量",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.1,
+      0.16
+    ]
+  },
+  {
+    "id": "A13",
+    "name": "斜肩对扣",
+    "p": [
+      "A7",
+      "F8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "base"
+    ],
+    "kind": "fold",
+    "action": "两饰块在同一拼缝两侧各压一段方向相反的斜肩，对齐尖端",
+    "param": "肩面倾角",
+    "axis": "angle",
+    "levels": [
+      8,
+      16,
+      24
+    ]
+  },
+  {
+    "id": "A14",
+    "name": "收并散片",
+    "p": [
+      "A8",
+      "I1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side",
+      "base"
+    ],
+    "kind": "layout",
+    "action": "将零散饰片并入单一矩形边界，片数和总面积不变，收紧包络",
+    "param": "包络占面宽比例",
+    "axis": "ratio",
+    "levels": [
+      0.55,
+      0.7,
+      0.85
+    ]
+  },
+  {
+    "id": "A15",
+    "name": "中段成团",
+    "p": [
+      "A8",
+      "G5",
+      "H4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side",
+      "base"
+    ],
+    "kind": "array",
+    "action": "三枚平齐饰片居中成组，保持整体中心和片宽，等量调节片距",
+    "param": "相邻净距",
+    "axis": "W",
+    "levels": [
+      0.02,
+      0.06,
+      0.11
+    ]
+  },
+  {
+    "id": "B01",
+    "name": "桥下留隙",
+    "p": [
+      "B1",
+      "B3"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "以两端实面限定横向盲隙，顶面保持直线，改变盲隙净高",
+    "param": "负隙高度",
+    "axis": "H",
+    "levels": [
+      0.04,
+      0.1,
+      0.18
+    ]
+  },
+  {
+    "id": "B02",
+    "name": "半月凹域",
+    "p": [
+      "B1",
+      "D3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "外轮廓内保留半月形凹面，以固定弦两端向内弧接",
+    "param": "最大退量",
+    "axis": "D",
+    "levels": [
+      0.15,
+      0.4,
+      0.65
+    ]
+  },
+  {
+    "id": "B03",
+    "name": "整带内退",
+    "p": [
+      "B2",
+      "I3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "在两条既定基准线之间平行下沉整条饰带，端部封口",
+    "param": "饰带退量",
+    "axis": "D",
+    "levels": [
+      0.18,
+      0.36,
+      0.6
+    ]
+  },
+  {
+    "id": "B04",
+    "name": "斜面后撤",
+    "p": [
+      "B2",
+      "H6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "固定远侧起折线，邻近功能侧的饰面向后倾，在安全边界前收口",
+    "param": "末端落差",
+    "axis": "D",
+    "levels": [
+      0.15,
+      0.4,
+      0.7
+    ]
+  },
+  {
+    "id": "B05",
+    "name": "唇下反扣",
+    "p": [
+      "B3",
+      "F7"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy",
+      "side"
+    ],
+    "kind": "fold",
+    "action": "留齐平上唇，内侧向回折出暗面，固定最深点只调整回折长度",
+    "param": "回折展开投影",
+    "axis": "H",
+    "levels": [
+      0.05,
+      0.12,
+      0.2
+    ]
+  },
+  {
+    "id": "B06",
+    "name": "三边开围",
+    "p": [
+      "B4",
+      "B7",
+      "H3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "三边连成平齐框，第四边两端向中间延续但不闭合",
+    "param": "第四边开口比例",
+    "axis": "ratio",
+    "levels": [
+      0.3,
+      0.55,
+      0.8
+    ]
+  },
+  {
+    "id": "B07",
+    "name": "角部抱合",
+    "p": [
+      "B4",
+      "F4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side"
+    ],
+    "kind": "step",
+    "action": "以交角为中心下沉两相邻面内区，留下连续等宽角框",
+    "param": "角框保留宽",
+    "axis": "W",
+    "levels": [
+      0.06,
+      0.12,
+      0.18
+    ]
+  },
+  {
+    "id": "B08",
+    "name": "双层透视边",
+    "p": [
+      "B5",
+      "A3"
+    ],
+    "zones": [
+      "side"
+    ],
+    "kind": "step",
+    "action": "保留既有玻璃与展板，金属内饰边相对外饰边内退，调整两层可见宽度",
+    "param": "内边占总边宽比例",
+    "axis": "ratio",
+    "levels": [
+      0.3,
+      0.5,
+      0.7
+    ]
+  },
+  {
+    "id": "B09",
+    "name": "叠影错边",
+    "p": [
+      "B5",
+      "G6"
+    ],
+    "zones": [
+      "side"
+    ],
+    "kind": "layout",
+    "action": "保持展板与玻璃原位，使金属饰边标线相对玻璃后既有可见轮廓横向错开，若无可见参照则停用",
+    "param": "轮廓错距",
+    "axis": "W",
+    "levels": [
+      0.02,
+      0.05,
+      0.09
+    ]
+  },
+  {
+    "id": "B10",
+    "name": "凹实相间",
+    "p": [
+      "B6",
+      "G3"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy",
+      "side"
+    ],
+    "kind": "groove",
+    "action": "同节距布置三条盲槽，节距不变，改变槽宽与节距之比",
+    "param": "盲槽占空比",
+    "axis": "ratio",
+    "levels": [
+      0.2,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "id": "B11",
+    "name": "错层实块",
+    "p": [
+      "B6",
+      "A3"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy",
+      "side"
+    ],
+    "kind": "step",
+    "action": "实面单元交替齐平和退入，每个单元等宽，保留连续背衬",
+    "param": "偶数单元退量",
+    "axis": "D",
+    "levels": [
+      0.2,
+      0.45,
+      0.7
+    ]
+  },
+  {
+    "id": "B12",
+    "name": "侧开楔口",
+    "p": [
+      "B7",
+      "C2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "在边带一侧压出楔形浅口，尖端不变，扩大入口侧跨度",
+    "param": "入口跨度",
+    "axis": "H",
+    "levels": [
+      0.15,
+      0.3,
+      0.45
+    ]
+  },
+  {
+    "id": "B13",
+    "name": "断环留口",
+    "p": [
+      "B7",
+      "F2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "封闭饰圈上侧以同一中线为准去掉一段装饰缝",
+    "param": "环线中断占周长比",
+    "axis": "ratio",
+    "levels": [
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  {
+    "id": "B14",
+    "name": "两进深框",
+    "p": [
+      "B8",
+      "A6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "两道内框逐级后退，固定落差和开口，分配两圈的可见宽度",
+    "param": "外圈宽度份额",
+    "axis": "ratio",
+    "levels": [
+      0.3,
+      0.5,
+      0.7
+    ]
+  },
+  {
+    "id": "B15",
+    "name": "透视套线",
+    "p": [
+      "B8",
+      "C1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "在饰面内嵌两道不接触的平面同心轮廓，外轮廓固定",
+    "param": "内外轮廓相似比",
+    "axis": "ratio",
+    "levels": [
+      0.56,
+      0.72,
+      0.88
+    ]
+  },
+  {
+    "id": "C01",
+    "name": "镜向收尖",
+    "p": [
+      "C1",
+      "G1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "在目标两侧对称布置内指楔形平面分区，尖端指向目标轴，保持同一材质",
+    "param": "每侧楔长",
+    "axis": "W",
+    "levels": [
+      0.18,
+      0.28,
+      0.38
+    ]
+  },
+  {
+    "id": "C02",
+    "name": "双坡向心",
+    "p": [
+      "C1",
+      "D6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side"
+    ],
+    "kind": "fold",
+    "action": "两片斜面从外缘向中部汇入一条止于金属区的谷线",
+    "param": "谷线退量",
+    "axis": "D",
+    "levels": [
+      0.15,
+      0.35,
+      0.55
+    ]
+  },
+  {
+    "id": "C03",
+    "name": "长尾指向",
+    "p": [
+      "C2",
+      "H6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "以接近方向为基准，分缝末端偏折指向功能边界，终点固定",
+    "param": "尾段偏折角",
+    "axis": "angle",
+    "levels": [
+      10,
+      20,
+      30
+    ]
+  },
+  {
+    "id": "C04",
+    "name": "单脊牵引",
+    "p": [
+      "C2",
+      "C3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side",
+      "base"
+    ],
+    "kind": "rib",
+    "action": "在后退的底面上留一条齐平脊，脊线沿行进方向逐渐变窄",
+    "param": "末端与起端宽比",
+    "axis": "ratio",
+    "levels": [
+      0.2,
+      0.45,
+      0.7
+    ]
+  },
+  {
+    "id": "C05",
+    "name": "梯带缩口",
+    "p": [
+      "C3",
+      "D4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "两条侧线从宽端向固定中线等量收拢，保持长度和入口宽度",
+    "param": "窄宽端比",
+    "axis": "ratio",
+    "levels": [
+      0.35,
+      0.55,
+      0.75
+    ]
+  },
+  {
+    "id": "C06",
+    "name": "消失槽",
+    "p": [
+      "C3",
+      "E4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "盲槽由等宽段进入收尖段，宽深同时衰减到零",
+    "param": "收尖段占槽长比",
+    "axis": "ratio",
+    "levels": [
+      0.2,
+      0.45,
+      0.7
+    ]
+  },
+  {
+    "id": "C07",
+    "name": "扇形分区",
+    "p": [
+      "C4",
+      "H2"
+    ],
+    "zones": [
+      "control",
+      "side",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "以目标邻边上的一点为极心，在有限扇区内等分平面饰片",
+    "param": "扇区片数",
+    "axis": "count",
+    "levels": [
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "id": "C08",
+    "name": "放射折片",
+    "p": [
+      "C4",
+      "E5"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "canopy",
+      "side"
+    ],
+    "kind": "fold",
+    "action": "以一点为起点压出三道共顶折面，边界外保持平整",
+    "param": "最外两脊夹角",
+    "axis": "angle",
+    "levels": [
+      30,
+      55,
+      80
+    ]
+  },
+  {
+    "id": "C09",
+    "name": "底段扩面",
+    "p": [
+      "C5",
+      "A4",
+      "I3"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "side"
+    ],
+    "kind": "seam",
+    "action": "从底边向上移动一条水平拼缝，使下部护件占比变化",
+    "param": "下部面高",
+    "axis": "H",
+    "levels": [
+      0.2,
+      0.32,
+      0.44
+    ]
+  },
+  {
+    "id": "C10",
+    "name": "上窄下宽",
+    "p": [
+      "C5",
+      "C8"
+    ],
+    "zones": [
+      "entry",
+      "base"
+    ],
+    "kind": "layout",
+    "action": "保持竖面中线与底端宽度，向顶端对称收窄主饰面",
+    "param": "顶底宽比",
+    "axis": "ratio",
+    "levels": [
+      0.55,
+      0.75,
+      0.9
+    ]
+  },
+  {
+    "id": "C11",
+    "name": "末梢抬升",
+    "p": [
+      "C6",
+      "E1"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "以水平浅槽为起点，末段沿相切上扬曲线离开基准线",
+    "param": "末梢上移量",
+    "axis": "H",
+    "levels": [
+      0.05,
+      0.12,
+      0.2
+    ]
+  },
+  {
+    "id": "C12",
+    "name": "斜向分层",
+    "p": [
+      "C6",
+      "I3"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "以板面中点为枢轴旋转贯穿饰面的直拼缝，与边界求交",
+    "param": "相对水平倾角",
+    "axis": "angle",
+    "levels": [
+      3,
+      8,
+      14
+    ]
+  },
+  {
+    "id": "C13",
+    "name": "水平夹带",
+    "p": [
+      "C7",
+      "I2"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "两条端点对齐的水平平面带夹出连续留白，改变中间空带高度",
+    "param": "空带高度",
+    "axis": "H",
+    "levels": [
+      0.08,
+      0.15,
+      0.24
+    ]
+  },
+  {
+    "id": "C14",
+    "name": "平伸翼片",
+    "p": [
+      "C7",
+      "B3"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy",
+      "side"
+    ],
+    "kind": "step",
+    "action": "中段饰块齐平，两端下侧退让形成水平翼缘，两端等长",
+    "param": "单端延伸长度",
+    "axis": "W",
+    "levels": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  {
+    "id": "C15",
+    "name": "竖长侧轨",
+    "p": [
+      "C8",
+      "I4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base"
+    ],
+    "kind": "groove",
+    "action": "在饰面长边旁压入一条竖向窄槽，中心高度固定",
+    "param": "侧轨长度",
+    "axis": "H",
+    "levels": [
+      0.5,
+      0.7,
+      0.9
+    ]
+  },
+  {
+    "id": "D01",
+    "name": "弦上拱肩",
+    "p": [
+      "D1",
+      "E6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "两端锚在内退基面，以圆弧向齐平面鼓起，弦线置于最大退深处",
+    "param": "拱高",
+    "axis": "D",
+    "levels": [
+      0.18,
+      0.45,
+      0.72
+    ]
+  },
+  {
+    "id": "D02",
+    "name": "双端束腰",
+    "p": [
+      "D1",
+      "D8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "固定内退截面端点与齐平峰顶，收放峰顶两侧等长水平切柄",
+    "param": "单侧切柄长",
+    "axis": "W",
+    "levels": [
+      0.08,
+      0.16,
+      0.24
+    ]
+  },
+  {
+    "id": "D03",
+    "name": "偏峰弧脊",
+    "p": [
+      "D2",
+      "H6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "在内退基面与齐平峰顶间用两段相切弧连接，沿横向迁移峰顶",
+    "param": "峰位横坐标",
+    "axis": "W",
+    "levels": [
+      0.32,
+      0.5,
+      0.68
+    ]
+  },
+  {
+    "id": "D04",
+    "name": "斜肩折脊",
+    "p": [
+      "D2",
+      "E5"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "两段不等宽斜面交于齐平棱脊，固定两侧内退端点",
+    "param": "左肩投影宽",
+    "axis": "W",
+    "levels": [
+      0.22,
+      0.38,
+      0.48
+    ]
+  },
+  {
+    "id": "D05",
+    "name": "凹弧鞍面",
+    "p": [
+      "D3",
+      "E6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "平面两侧留边相同，内部用一段圆弧内弯，弦宽不动",
+    "param": "中部矢深",
+    "axis": "D",
+    "levels": [
+      0.12,
+      0.3,
+      0.48
+    ]
+  },
+  {
+    "id": "D06",
+    "name": "托底弯槽",
+    "p": [
+      "D3",
+      "F7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "在固定下边前压入带圆弧槽底的浅槽，齐平留出窄托唇",
+    "param": "托唇高度",
+    "axis": "H",
+    "levels": [
+      0.04,
+      0.08,
+      0.14
+    ]
+  },
+  {
+    "id": "D07",
+    "name": "内收梯槽",
+    "p": [
+      "D4",
+      "B2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "固定梯形槽开口和深度，移动两侧槽脚改变底部宽度",
+    "param": "槽底与槽口宽比",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "D08",
+    "name": "斜壁内眶",
+    "p": [
+      "D4",
+      "F1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "外框保持矩形，内框在凹面上等比缩小，四边做斜接",
+    "param": "内框与外框宽比",
+    "axis": "ratio",
+    "levels": [
+      0.65,
+      0.78,
+      0.9
+    ]
+  },
+  {
+    "id": "D09",
+    "name": "翼缘渐薄",
+    "p": [
+      "D5",
+      "A5"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "base",
+      "canopy",
+      "side"
+    ],
+    "kind": "fold",
+    "action": "齐平外沿不动，内侧回边由根部向末梢收浅，不改板材壁厚",
+    "param": "末梢与根部回深比",
+    "axis": "ratio",
+    "levels": [
+      0.2,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "D10",
+    "name": "渐深腰线",
+    "p": [
+      "D5",
+      "B8"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "保持槽口等宽，由浅至深改变槽底坡度，末端止于收口面",
+    "param": "末端深度",
+    "axis": "D",
+    "levels": [
+      0.2,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "D11",
+    "name": "双肩留谷",
+    "p": [
+      "D6",
+      "A6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "rib",
+    "action": "饰带内压浅槽并保留两条等高原面肩脊，对称移动脊线",
+    "param": "双脊中心距",
+    "axis": "W",
+    "levels": [
+      0.28,
+      0.46,
+      0.64
+    ]
+  },
+  {
+    "id": "D12",
+    "name": "中台双折",
+    "p": [
+      "D7",
+      "A8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "中部保留平直平台，经等长斜面连接后退两侧，中轴不变",
+    "param": "平台宽",
+    "axis": "W",
+    "levels": [
+      0.24,
+      0.46,
+      0.68
+    ]
+  },
+  {
+    "id": "D13",
+    "name": "平底弧接",
+    "p": [
+      "D7",
+      "E1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "两侧原面经相切圆弧接近内退平底，改变平底直段占比",
+    "param": "平底宽",
+    "axis": "W",
+    "levels": [
+      0.2,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "id": "D14",
+    "name": "缩颈展开",
+    "p": [
+      "D8",
+      "C3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "沿长向连续放样，两端截面同宽，固定中部缩颈位置，调整腰宽",
+    "param": "腰宽与端宽比",
+    "axis": "ratio",
+    "levels": [
+      0.4,
+      0.6,
+      0.8
+    ]
+  },
+  {
+    "id": "D15",
+    "name": "浅深浅起伏",
+    "p": [
+      "D8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "深度从齐平面逐渐增加再回零，前后两段以水平切线相接",
+    "param": "最深点纵坐标",
+    "axis": "H",
+    "levels": [
+      0.25,
+      0.45,
+      0.65
+    ]
+  },
+  {
+    "id": "E01",
+    "name": "切线过肩",
+    "p": [
+      "E1",
+      "D7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "用三次曲线连接两段平行错层面，保持端点切向，等量伸缩切柄",
+    "param": "切柄与跨距比",
+    "axis": "ratio",
+    "levels": [
+      0.18,
+      0.3,
+      0.42
+    ]
+  },
+  {
+    "id": "E02",
+    "name": "圆弧接斜面",
+    "p": [
+      "E1",
+      "E7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "在平面与内折斜面之间嵌入公切圆弧，仅移动平面侧切点",
+    "param": "切点离理论交线距离",
+    "axis": "W",
+    "levels": [
+      0.02,
+      0.05,
+      0.09
+    ]
+  },
+  {
+    "id": "E03",
+    "name": "五次缓接",
+    "p": [
+      "E2",
+      "E4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "用五次平滑步进连接两平行层面，端点斜率与二阶导数归零",
+    "param": "过渡跨度",
+    "axis": "W",
+    "levels": [
+      0.18,
+      0.34,
+      0.5
+    ]
+  },
+  {
+    "id": "E04",
+    "name": "曲率对称冠",
+    "p": [
+      "E2",
+      "D1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "在后退平面上以两段五次曲线拱至齐平中心，端部曲率归零",
+    "param": "中央冠面总宽",
+    "axis": "W",
+    "levels": [
+      0.3,
+      0.55,
+      0.8
+    ]
+  },
+  {
+    "id": "E05",
+    "name": "反弯边",
+    "p": [
+      "E3",
+      "E8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "两个反向圆弧在中点共切，前后基准平行，固定总落差",
+    "param": "反弯段跨度",
+    "axis": "W",
+    "levels": [
+      0.15,
+      0.3,
+      0.45
+    ]
+  },
+  {
+    "id": "E06",
+    "name": "双波换向",
+    "p": [
+      "E3",
+      "D8"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "内退带内沿长向布置先凹后凸的单周期余弦轮廓，齐平封顶",
+    "param": "波形占带长比例",
+    "axis": "ratio",
+    "levels": [
+      0.45,
+      0.65,
+      0.85
+    ]
+  },
+  {
+    "id": "E07",
+    "name": "脊线淡出",
+    "p": [
+      "E4",
+      "I8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "rib",
+    "action": "内退带中峰脊由显至隐，截面高度沿纵向平滑归零",
+    "param": "淡出段长度",
+    "axis": "H",
+    "levels": [
+      0.12,
+      0.28,
+      0.44
+    ]
+  },
+  {
+    "id": "E08",
+    "name": "折痕消散",
+    "p": [
+      "E4",
+      "F2"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "保持折线方向，向端部同步减小折入角与折面宽度，收于平面",
+    "param": "退折段占线长比",
+    "axis": "ratio",
+    "levels": [
+      0.15,
+      0.35,
+      0.55
+    ]
+  },
+  {
+    "id": "E09",
+    "name": "三折切角",
+    "p": [
+      "E5",
+      "F4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "对单一内折角分三片折转，总转角不变，调整中片分担角度",
+    "param": "中片分角比例",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.45,
+      0.65
+    ]
+  },
+  {
+    "id": "E10",
+    "name": "对角折面",
+    "p": [
+      "E5",
+      "H2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "内退矩形四角同深，以一条对角线中点做抬升顶点，三角面拼接",
+    "param": "顶点抬升量",
+    "axis": "D",
+    "levels": [
+      0.14,
+      0.35,
+      0.56
+    ]
+  },
+  {
+    "id": "E11",
+    "name": "圆柱卷边",
+    "p": [
+      "E6",
+      "F1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "沿直母线扫掠恒定圆弧，向内卷回并在余量内截断",
+    "param": "卷边转角",
+    "axis": "angle",
+    "levels": [
+      20,
+      45,
+      70
+    ]
+  },
+  {
+    "id": "E12",
+    "name": "锥段收口",
+    "p": [
+      "E6",
+      "I6"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy",
+      "side"
+    ],
+    "kind": "curve",
+    "action": "用截锥局部曲面衔接两道相似弧边，母线指向同一虚顶点",
+    "param": "小端与大端半径比",
+    "axis": "ratio",
+    "levels": [
+      0.45,
+      0.65,
+      0.85
+    ]
+  },
+  {
+    "id": "E13",
+    "name": "局部退圆",
+    "p": [
+      "E7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "在外饰边中段做圆滑退角，向两端渐减为原折线",
+    "param": "圆滑段长",
+    "axis": "H",
+    "levels": [
+      0.2,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "id": "E14",
+    "name": "窄峰展宽",
+    "p": [
+      "E8",
+      "D2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "固定圆滑峰顶高度和两侧端点，向两边对称扩大低曲率顶带",
+    "param": "顶带宽",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.12,
+      0.2
+    ]
+  },
+  {
+    "id": "E15",
+    "name": "过肩紧转",
+    "p": [
+      "E8",
+      "E2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "在过肩曲线上移动曲率峰位，固定两端切向与高度，检查梳线连续",
+    "param": "曲率峰值相对位置",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "F01",
+    "name": "整圈包边",
+    "p": [
+      "F1",
+      "A6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "沿金属饰片外轮廓向内等距偏置形成平齐环带，角部同步修剪",
+    "param": "环带宽",
+    "axis": "W",
+    "levels": [
+      0.02,
+      0.05,
+      0.08
+    ]
+  },
+  {
+    "id": "F02",
+    "name": "通角卷唇",
+    "p": [
+      "F1",
+      "F4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "让饰边沿相邻两面折回并在转角相接，保持前缘齐平",
+    "param": "卷唇内返深度",
+    "axis": "D",
+    "levels": [
+      0.15,
+      0.35,
+      0.55
+    ]
+  },
+  {
+    "id": "F03",
+    "name": "让位断线",
+    "p": [
+      "F2",
+      "H1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "在靠近交互或维护标记的位置断开装饰线，两端保持共线",
+    "param": "断线长度",
+    "axis": "H",
+    "levels": [
+      0.06,
+      0.14,
+      0.22
+    ]
+  },
+  {
+    "id": "F04",
+    "name": "跨缝止笔",
+    "p": [
+      "F2",
+      "I7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "两侧面饰线在既有接缝前对称停笔，保留完整功能缝",
+    "param": "单侧停笔距离",
+    "axis": "W",
+    "levels": [
+      0.02,
+      0.06,
+      0.1
+    ]
+  },
+  {
+    "id": "F05",
+    "name": "嵌缝入谷",
+    "p": [
+      "F3",
+      "I7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "用同一浅槽容纳既有拼缝，缝宽与密封保持原值，仅调槽深",
+    "param": "藏缝槽深",
+    "axis": "D",
+    "levels": [
+      0.12,
+      0.24,
+      0.36
+    ]
+  },
+  {
+    "id": "F06",
+    "name": "拼缝贴边",
+    "p": [
+      "F3",
+      "G2",
+      "J6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "将可调饰片接缝平行靠近已有基准边，不动检修开启线",
+    "param": "缝至基准边距离",
+    "axis": "W",
+    "levels": [
+      0.03,
+      0.09,
+      0.15
+    ]
+  },
+  {
+    "id": "F07",
+    "name": "折角回带",
+    "p": [
+      "F4",
+      "I5"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "装饰面在金属转角内折后，沿邻接面延续一段再终止",
+    "param": "邻面延续宽度",
+    "axis": "W",
+    "levels": [
+      0.08,
+      0.18,
+      0.28
+    ]
+  },
+  {
+    "id": "F08",
+    "name": "齐缝切角",
+    "p": [
+      "F5",
+      "J2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "一道平齐分件线连接两相邻边，形成可分离的角片",
+    "param": "两边归一切点位置",
+    "axis": "ratio",
+    "levels": [
+      0.15,
+      0.3,
+      0.45
+    ]
+  },
+  {
+    "id": "F09",
+    "name": "平齐内嵌",
+    "p": [
+      "F5",
+      "H3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "保持嵌片与外饰同面，闭合分缝随嵌片同步缩放，中心固定",
+    "param": "嵌片与母板宽比",
+    "axis": "ratio",
+    "levels": [
+      0.32,
+      0.52,
+      0.72
+    ]
+  },
+  {
+    "id": "F10",
+    "name": "错层压边",
+    "p": [
+      "F6",
+      "J3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "上片齐平压住退入的下片，搭接段平行，固定两面层差",
+    "param": "沿高度搭接长度",
+    "axis": "H",
+    "levels": [
+      0.03,
+      0.07,
+      0.11
+    ]
+  },
+  {
+    "id": "F11",
+    "name": "折线搭接口",
+    "p": [
+      "F6",
+      "A7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "两块饰片共用折线接缝，改变上下两段平行缝的横向错距",
+    "param": "两段错距",
+    "axis": "W",
+    "levels": [
+      0.05,
+      0.12,
+      0.2
+    ]
+  },
+  {
+    "id": "F12",
+    "name": "回字止口",
+    "p": [
+      "F7",
+      "J3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "在饰片内缘下沉一级环面，预留密封通道与拆装空间",
+    "param": "止口退量",
+    "axis": "D",
+    "levels": [
+      0.15,
+      0.3,
+      0.45
+    ]
+  },
+  {
+    "id": "F13",
+    "name": "边端藏唇",
+    "p": [
+      "F7",
+      "J1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "base"
+    ],
+    "kind": "fold",
+    "action": "易擦碰端的外饰向自身背后折返，切边退出触及区",
+    "param": "返边深度",
+    "axis": "D",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "F14",
+    "name": "等距复形",
+    "p": [
+      "F8",
+      "G7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "从既有金属轮廓内偏绘出第二线，保留邻边转角关系",
+    "param": "内偏距离",
+    "axis": "W",
+    "levels": [
+      0.03,
+      0.07,
+      0.11
+    ]
+  },
+  {
+    "id": "F15",
+    "name": "异侧同角",
+    "p": [
+      "F8",
+      "G1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "两个分离角片沿局部对称轴作镜像斜切，保留外框端点",
+    "param": "斜切线与短边夹角",
+    "axis": "angle",
+    "levels": [
+      25,
+      40,
+      55
+    ]
+  },
+  {
+    "id": "G01",
+    "name": "镜向直缝",
+    "p": [
+      "G1",
+      "I4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "以固定中轴为镜面布置两条平行直缝，中心板不偏移",
+    "param": "缝间净距",
+    "axis": "W",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "G02",
+    "name": "对顶弧段",
+    "p": [
+      "G1",
+      "F8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "两段相同弧带面对面布置，端点固定，弧顶对称靠近",
+    "param": "单弧矢高",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.09,
+      0.14
+    ]
+  },
+  {
+    "id": "G03",
+    "name": "中轴串联",
+    "p": [
+      "G2",
+      "H7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "三个等大标记沿基准轴排列，保持首尾位置，仅移动中间标记",
+    "param": "中标位置占全长比",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "G04",
+    "name": "齐头分片",
+    "p": [
+      "G2",
+      "I2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "多条竖向接缝都终止于同一横向饰带，联动改变横带标高",
+    "param": "横带纵坐标",
+    "axis": "H",
+    "levels": [
+      0.3,
+      0.5,
+      0.7
+    ]
+  },
+  {
+    "id": "G05",
+    "name": "横向等分",
+    "p": [
+      "G3",
+      "G7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "保持起止线固定，按相同节距等分横向饰带",
+    "param": "单元数量",
+    "axis": "count",
+    "levels": [
+      3,
+      6,
+      9
+    ]
+  },
+  {
+    "id": "G06",
+    "name": "连续竖槽",
+    "p": [
+      "G3",
+      "C8"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "side"
+    ],
+    "kind": "groove",
+    "action": "三条平行盲槽等距对称排布，固定槽宽与槽深，相邻中心等量分开",
+    "param": "槽中心距",
+    "axis": "W",
+    "levels": [
+      0.12,
+      0.2,
+      0.28
+    ]
+  },
+  {
+    "id": "G07",
+    "name": "等差排距",
+    "p": [
+      "G4",
+      "C2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "固定五枚窄条首尾中心，沿阅读方向线性改变间距，保持总长",
+    "param": "末距与首距比",
+    "axis": "ratio",
+    "levels": [
+      0.28,
+      0.56,
+      0.84
+    ]
+  },
+  {
+    "id": "G08",
+    "name": "宽度渐缩",
+    "p": [
+      "G4",
+      "C3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "保持五条饰片的中心等距，宽度按等差数列收小",
+    "param": "末条与首条宽比",
+    "axis": "ratio",
+    "levels": [
+      0.2,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "G09",
+    "name": "长短节拍",
+    "p": [
+      "G5",
+      "H4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "按一长两短循环排列平面刻线，长线与间距不动",
+    "param": "短长线比",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "G10",
+    "name": "簇间留白",
+    "p": [
+      "G5",
+      "I1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "每组三片共两组，以中线对称分开，保持组内尺寸",
+    "param": "组间净空",
+    "axis": "W",
+    "levels": [
+      0.08,
+      0.16,
+      0.24
+    ]
+  },
+  {
+    "id": "G11",
+    "name": "半步错列",
+    "p": [
+      "G6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "两排同节距单元仅第二排沿行向错动，边界处裁断",
+    "param": "错位与节距比",
+    "axis": "ratio",
+    "levels": [
+      0.2,
+      0.35,
+      0.5
+    ]
+  },
+  {
+    "id": "G12",
+    "name": "阶梯分缝",
+    "p": [
+      "G6",
+      "J2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "三个相邻拼接区的横缝按相同高度逐级错开，中央缝不变",
+    "param": "相邻缝高差",
+    "axis": "H",
+    "levels": [
+      0.04,
+      0.09,
+      0.14
+    ]
+  },
+  {
+    "id": "G13",
+    "name": "公模拼合",
+    "p": [
+      "G7",
+      "J8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "将饰片按统一底格分成两种规格，宽度始终保持一比二，循环铺满",
+    "param": "成组数",
+    "axis": "count",
+    "levels": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "G14",
+    "name": "孤立宽片",
+    "p": [
+      "G8",
+      "H2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "七格中仅放宽中央格，其余六格均分余宽，端点不动",
+    "param": "中格占宽",
+    "axis": "W",
+    "levels": [
+      0.2,
+      0.3,
+      0.4
+    ]
+  },
+  {
+    "id": "G15",
+    "name": "局部反向",
+    "p": [
+      "G8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "平面排列的五个标记中只旋转目标侧的一个，其余平行",
+    "param": "单件偏转角",
+    "axis": "angle",
+    "levels": [
+      15,
+      30,
+      60
+    ]
+  },
+  {
+    "id": "H01",
+    "name": "斜视露带",
+    "p": [
+      "H1",
+      "H6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "平齐饰边内折，仅在斜向接近时露出窄侧壁，既有标识保持完整",
+    "param": "侧壁进深",
+    "axis": "D",
+    "levels": [
+      0.2,
+      0.45,
+      0.7
+    ]
+  },
+  {
+    "id": "H02",
+    "name": "局部浅池",
+    "p": [
+      "H1",
+      "I8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "curve",
+    "action": "在识别点旁将一小段平面向内压低，四周平滑回零，保持探手净空",
+    "param": "凹面纵向跨度",
+    "axis": "H",
+    "levels": [
+      0.15,
+      0.3,
+      0.45
+    ]
+  },
+  {
+    "id": "H03",
+    "name": "定位短标",
+    "p": [
+      "H2",
+      "G8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "在固定目标旁沿其短边放置单一定位条，不遮挡既有图文",
+    "param": "定位条长",
+    "axis": "H",
+    "levels": [
+      0.1,
+      0.22,
+      0.34
+    ]
+  },
+  {
+    "id": "H04",
+    "name": "焦点围角",
+    "p": [
+      "H2",
+      "B7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "只留两枚对角定位标，角点固定，四条短边等量伸缩",
+    "param": "单臂相对边长",
+    "axis": "ratio",
+    "levels": [
+      0.08,
+      0.16,
+      0.24
+    ]
+  },
+  {
+    "id": "H05",
+    "name": "边外净带",
+    "p": [
+      "H3",
+      "I1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "围绕不可改动的信息边界划出连续无装饰区，将相邻线条截短",
+    "param": "净带宽",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.1,
+      0.16
+    ]
+  },
+  {
+    "id": "H06",
+    "name": "独立暗沟",
+    "p": [
+      "H3",
+      "B4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "在金属区域用闭合浅沟隔开识别区域与相邻大面，不切断功能密封",
+    "param": "沟底退量",
+    "axis": "D",
+    "levels": [
+      0.1,
+      0.22,
+      0.34
+    ]
+  },
+  {
+    "id": "H07",
+    "name": "远近套级",
+    "p": [
+      "H4",
+      "H1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "远距离定位宽带保持完整，只在一端增加等距细标记组",
+    "param": "细标数",
+    "axis": "count",
+    "levels": [
+      3,
+      5,
+      7
+    ]
+  },
+  {
+    "id": "H08",
+    "name": "主副框嵌套",
+    "p": [
+      "H4",
+      "A6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "主框保持不动，次级框只在操作邻边展开，二者共享一个角",
+    "param": "次框占主框高比",
+    "axis": "ratio",
+    "levels": [
+      0.2,
+      0.35,
+      0.5
+    ]
+  },
+  {
+    "id": "H09",
+    "name": "到位凹点",
+    "p": [
+      "H5",
+      "H2"
+    ],
+    "zones": [
+      "control",
+      "base"
+    ],
+    "kind": "curve",
+    "action": "仅在可触装饰区压成圆滑浅凹用于定位，避开按钮行程与缝边",
+    "param": "指示凹深",
+    "axis": "D",
+    "levels": [
+      0.08,
+      0.16,
+      0.24
+    ]
+  },
+  {
+    "id": "H10",
+    "name": "顺指浅脊",
+    "p": [
+      "H5",
+      "C2"
+    ],
+    "zones": [
+      "control",
+      "base"
+    ],
+    "kind": "rib",
+    "action": "在已退底面保留两条齐平圆脊，沿触摸方向收束，止于目标前",
+    "param": "末端脊距",
+    "axis": "W",
+    "levels": [
+      0.06,
+      0.12,
+      0.18
+    ]
+  },
+  {
+    "id": "H11",
+    "name": "迎向折片",
+    "p": [
+      "H6",
+      "C2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "保留器件安装平面，邻侧饰带向接近侧呈单一斜面，内折收边",
+    "param": "有效斜面宽",
+    "axis": "W",
+    "levels": [
+      0.1,
+      0.22,
+      0.34
+    ]
+  },
+  {
+    "id": "H12",
+    "name": "先导短带",
+    "p": [
+      "H7",
+      "C2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "沿目标接近方向加一段前导带，终点与目标留出确切空隙",
+    "param": "空隙宽",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.08,
+      0.12
+    ]
+  },
+  {
+    "id": "H13",
+    "name": "逐项增宽",
+    "p": [
+      "H7",
+      "G4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "三个平齐提示块朝终点递增，末块固定，首末之间线性插值",
+    "param": "首末宽比",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "H14",
+    "name": "合缝成环",
+    "p": [
+      "H8",
+      "F2"
+    ],
+    "zones": [
+      "control",
+      "base",
+      "entry"
+    ],
+    "kind": "layout",
+    "action": "仅在已有检修接缝两侧做两段可拆的对位弧线，完全合拢才成整环，不代替锁止标识",
+    "param": "活动侧分得圆心角",
+    "axis": "angle",
+    "levels": [
+      30,
+      60,
+      90
+    ]
+  },
+  {
+    "id": "H15",
+    "name": "双边对齐标线",
+    "p": [
+      "H8",
+      "G2"
+    ],
+    "zones": [
+      "control",
+      "base",
+      "entry"
+    ],
+    "kind": "layout",
+    "action": "在可见检修盖与邻接固定件处各布一短线，完全闭合时对齐，避开既有警示",
+    "param": "线位占边长比例",
+    "axis": "ratio",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "I01",
+    "name": "无缝中场",
+    "p": [
+      "I1",
+      "A8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "把装饰元素限制在两端，以中央净面连成一体，两侧同时退让",
+    "param": "中央净面宽",
+    "axis": "W",
+    "levels": [
+      0.45,
+      0.65,
+      0.85
+    ]
+  },
+  {
+    "id": "I02",
+    "name": "靠边集线",
+    "p": [
+      "I1",
+      "F3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "两条非功能装饰缝集中于同一侧，固定间距并整体横移",
+    "param": "外缝至侧边距离",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.12,
+      0.2
+    ]
+  },
+  {
+    "id": "I03",
+    "name": "跨板平线",
+    "p": [
+      "I2",
+      "G2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "相邻饰板用同一水平线穿接，避开功能孔，仅移动整组基准线",
+    "param": "基准线高",
+    "axis": "H",
+    "levels": [
+      0.2,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "id": "I04",
+    "name": "通长浅腰",
+    "p": [
+      "I2",
+      "C7"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "各片上同宽浅槽在接缝两侧对齐，深度共同调整，分件不跨接",
+    "param": "腰槽深度",
+    "axis": "D",
+    "levels": [
+      0.1,
+      0.24,
+      0.38
+    ]
+  },
+  {
+    "id": "I05",
+    "name": "三段平铺",
+    "p": [
+      "I3",
+      "A1"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "两条横缝以同一腰线为中心等距分开，上下留量对称",
+    "param": "中段占高",
+    "axis": "H",
+    "levels": [
+      0.2,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "id": "I06",
+    "name": "顶下分影",
+    "p": [
+      "I3",
+      "A5"
+    ],
+    "zones": [
+      "entry",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "上段饰板向内退入形成阴影层，下段完整，保持交界高度",
+    "param": "上层退入量",
+    "axis": "D",
+    "levels": [
+      0.15,
+      0.35,
+      0.55
+    ]
+  },
+  {
+    "id": "I07",
+    "name": "纵贯边带",
+    "p": [
+      "I4",
+      "C8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "保留完整中央平面，一侧垂直饰带从顶到底不间断",
+    "param": "边带宽",
+    "axis": "W",
+    "levels": [
+      0.08,
+      0.16,
+      0.24
+    ]
+  },
+  {
+    "id": "I08",
+    "name": "转面接缝",
+    "p": [
+      "I5",
+      "F4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "将可调水平饰缝在折角处连续展开，两面接点同高，终点限定在金属件内",
+    "param": "接缝标高",
+    "axis": "H",
+    "levels": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "id": "I09",
+    "name": "绕角渐退",
+    "p": [
+      "I5",
+      "E4"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "groove",
+    "action": "正面浅沟以同一截面越过装饰角，沿侧面短程衰减至平齐",
+    "param": "侧面淡出距离",
+    "axis": "W",
+    "levels": [
+      0.08,
+      0.18,
+      0.28
+    ]
+  },
+  {
+    "id": "I10",
+    "name": "端面平封",
+    "p": [
+      "I6",
+      "J8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "以一片平齐封端板合并多根饰条的端点，封端线垂直主方向",
+    "param": "封端板宽",
+    "axis": "W",
+    "levels": [
+      0.05,
+      0.12,
+      0.19
+    ]
+  },
+  {
+    "id": "I11",
+    "name": "末端斜落",
+    "p": [
+      "I6",
+      "C3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "长条饰沿接近端点时向内斜折至退入基面，固定端点与落差",
+    "param": "斜落段长度",
+    "axis": "W",
+    "levels": [
+      0.06,
+      0.14,
+      0.22
+    ]
+  },
+  {
+    "id": "I12",
+    "name": "顺纹并缝",
+    "p": [
+      "I7",
+      "G7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "固定拼缝作为重复格的基准，使装饰线与拼缝同向同宽，向两侧等分",
+    "param": "单侧分格数",
+    "axis": "count",
+    "levels": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "id": "I13",
+    "name": "遮缝阶差",
+    "p": [
+      "I7",
+      "J6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "将装饰搭缝放入细阶下侧，保持可拆与排水净距",
+    "param": "遮挡台阶落差",
+    "axis": "D",
+    "levels": [
+      0.1,
+      0.25,
+      0.4
+    ]
+  },
+  {
+    "id": "I14",
+    "name": "端部纹区",
+    "p": [
+      "I8",
+      "G5"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "array",
+    "action": "只在饰条末端限定区内铺三条等距细纹，外段全部留白",
+    "param": "纹区长度",
+    "axis": "W",
+    "levels": [
+      0.12,
+      0.24,
+      0.36
+    ]
+  },
+  {
+    "id": "I15",
+    "name": "窄域翻面",
+    "p": [
+      "I8",
+      "E5"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "在指定局部矩形内做一对相背折面，四周归至原面，不改外轮廓",
+    "param": "折面区高度",
+    "axis": "H",
+    "levels": [
+      0.1,
+      0.22,
+      0.34
+    ]
+  },
+  {
+    "id": "J01",
+    "name": "分段护脚",
+    "p": [
+      "J1",
+      "J8"
+    ],
+    "zones": [
+      "entry",
+      "base"
+    ],
+    "kind": "seam",
+    "action": "下沿易损区分割为独立护脚，缝高避开原固定点，门洞不变",
+    "param": "替换段高度",
+    "axis": "H",
+    "levels": [
+      0.15,
+      0.28,
+      0.41
+    ]
+  },
+  {
+    "id": "J02",
+    "name": "换角独立",
+    "p": [
+      "J1",
+      "F4"
+    ],
+    "zones": [
+      "entry",
+      "base"
+    ],
+    "kind": "seam",
+    "action": "两面易碰金属交角单独分件，相邻两面沿展开方向等量留边",
+    "param": "单侧防擦片宽",
+    "axis": "W",
+    "levels": [
+      0.08,
+      0.16,
+      0.24
+    ]
+  },
+  {
+    "id": "J03",
+    "name": "拆件识别线",
+    "p": [
+      "J2",
+      "H3"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "在可拆件外缘空白区内偏出一段细轮廓标，止于接缝之前",
+    "param": "标记占周长比",
+    "axis": "ratio",
+    "levels": [
+      0.12,
+      0.24,
+      0.36
+    ]
+  },
+  {
+    "id": "J04",
+    "name": "错肩拼角",
+    "p": [
+      "J2",
+      "A7"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "在三片交汇位置让次缝错开，避免四角同点，保持主缝通长",
+    "param": "次缝间距",
+    "axis": "W",
+    "levels": [
+      0.06,
+      0.12,
+      0.18
+    ]
+  },
+  {
+    "id": "J05",
+    "name": "嵌入副盖",
+    "p": [
+      "J3",
+      "A6"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "金属饰盖压入外框的局部台阶，盖顶齐平，外框密封位固定",
+    "param": "内肩承托宽",
+    "axis": "W",
+    "levels": [
+      0.03,
+      0.06,
+      0.09
+    ]
+  },
+  {
+    "id": "J06",
+    "name": "套筒分阶",
+    "p": [
+      "J3",
+      "B8"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "独立外包件在端部内折，将回边藏进内衬安全区",
+    "param": "端部套入深度",
+    "axis": "D",
+    "levels": [
+      0.2,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "id": "J07",
+    "name": "单肋起伏",
+    "p": [
+      "J4",
+      "D1"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "rib",
+    "action": "内退底片上设置一条等高帽形肋，肋顶不越原面，侧壁对称",
+    "param": "帽顶宽",
+    "axis": "W",
+    "levels": [
+      0.04,
+      0.09,
+      0.14
+    ]
+  },
+  {
+    "id": "J08",
+    "name": "交会斜肋",
+    "p": [
+      "J4",
+      "C4"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy"
+    ],
+    "kind": "rib",
+    "action": "在后退底板内设置两条交会斜肋，交点固定，肋顶齐平",
+    "param": "双肋夹角",
+    "axis": "angle",
+    "levels": [
+      30,
+      50,
+      70
+    ]
+  },
+  {
+    "id": "J09",
+    "name": "接点环",
+    "p": [
+      "J5",
+      "H2"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "layout",
+    "action": "以已有连接点为心绘一圈等距标识，保留工具进入直径",
+    "param": "环线与工具区净距",
+    "axis": "W",
+    "levels": [
+      0.02,
+      0.05,
+      0.08
+    ]
+  },
+  {
+    "id": "J10",
+    "name": "接合片显露",
+    "p": [
+      "J5",
+      "F6"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "step",
+    "action": "在装饰层相接处留出局部浅台，使原有连接片端部可见",
+    "param": "外露段长度",
+    "axis": "W",
+    "levels": [
+      0.05,
+      0.1,
+      0.15
+    ]
+  },
+  {
+    "id": "J11",
+    "name": "盖帽隐接",
+    "p": [
+      "J6",
+      "F5"
+    ],
+    "zones": [
+      "control",
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "seam",
+    "action": "让独立齐平装饰盖沿已有构造线分界，内含连接点及拆卸净距",
+    "param": "盖片外缘余量",
+    "axis": "W",
+    "levels": [
+      0.03,
+      0.06,
+      0.09
+    ]
+  },
+  {
+    "id": "J12",
+    "name": "内唇藏点",
+    "p": [
+      "J6",
+      "F7"
+    ],
+    "zones": [
+      "entry",
+      "side",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "从装饰自由边向内折返，遮住已有接点侧视线，保留工具通道",
+    "param": "内唇回深",
+    "axis": "D",
+    "levels": [
+      0.15,
+      0.3,
+      0.45
+    ]
+  },
+  {
+    "id": "J13",
+    "name": "滴水断槽",
+    "p": [
+      "J7",
+      "B7"
+    ],
+    "zones": [
+      "canopy",
+      "entry",
+      "base"
+    ],
+    "kind": "groove",
+    "action": "在金属下缘开向下的连续浅盲槽，仅调整槽与外缘的距离",
+    "param": "退边距离",
+    "axis": "W",
+    "levels": [
+      0.05,
+      0.12,
+      0.19
+    ]
+  },
+  {
+    "id": "J14",
+    "name": "排水坡肩",
+    "p": [
+      "J7",
+      "E6"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy"
+    ],
+    "kind": "fold",
+    "action": "上缘饰片朝既有安全排水侧单向找坡，不向门口或设备排水",
+    "param": "末端降量",
+    "axis": "D",
+    "levels": [
+      0.06,
+      0.14,
+      0.22
+    ]
+  },
+  {
+    "id": "J15",
+    "name": "同宽换片",
+    "p": [
+      "J8",
+      "G7"
+    ],
+    "zones": [
+      "entry",
+      "base",
+      "canopy",
+      "side"
+    ],
+    "kind": "array",
+    "action": "对无功能开孔的可换外饰按等宽划分单元，缝位避开原固定件",
+    "param": "可换单元数量",
+    "axis": "count",
+    "levels": [
+      2,
+      3,
+      5
+    ]
+  }
+]

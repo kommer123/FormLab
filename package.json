@@ -1,0 +1,15 @@
+{
+  "name": "formlab-studio",
+  "description": "FormLab 3.2 · 工业设计概念发现、造型推导和分层盲评",
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true,
+  "version": "3.2.0",
+  "scripts": {
+    "start": "node server32.js",
+    "build": "node src/v32/build.js",
+    "test": "node --test",
+    "formlab": "node src/v32/cli.js"
+  }
+}
