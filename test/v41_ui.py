@@ -76,7 +76,7 @@ with sync_playwright() as api:
         with open(path) as f:
             assert json.load(f)['schema']=='formlab.work.4.1'
         page.set_input_files('#import',path)
-        page.wait_for_function("document.querySelector('#notice').textContent.includes('已核对')")
+        page.locator("#notice").filter(has_text="已核对").wait_for(state="visible")
         page.reload()
         page.wait_for_selector('.stats')
         assert int(page.locator('.stats strong').first.inner_text())==initial+5
