@@ -6,3 +6,10 @@
 !src/**
 !test/
 !test/**
+!cloud/
+cloud/*
+!cloud/link-lab.mjs
+src/**/*.sqlite*
+src/**/*.db
+src/**/*.png
+src/**/*.zip

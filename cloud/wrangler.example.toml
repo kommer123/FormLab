@@ -1,0 +1,14 @@
+name = "formlab-workbench"
+main = "dist/cloud/index.mjs"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "formlab-workbench"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+migrations_dir = "cloud/migrations"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "formlab-pictures"

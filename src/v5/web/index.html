@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>FormLab 5.0 · 工业设计工作台</title>
+<link rel="stylesheet" href="/v5/style.css">
+<script defer src="/v5/sync.js"></script>
+<script defer src="/v5/app.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+  <a class="logo inline" href="#home" aria-label="FormLab 5.0 首页">
+    <svg width="30" height="32" viewBox="0 0 30 32" aria-hidden="true">
+      <path d="M1 7 15 0 29 7 15 14Z" fill="#176456"/><path d="M1 11 15 18 29 11V18L15 25 1 18Z" fill="#299D80"/><path d="M1 22 11 27V32L1 27Z" fill="#176456"/>
+    </svg>FormLab <span>5.0</span>
+  </a>
+  <nav aria-label="工作台导航"><a href="#home">工作台</a><a href="/lab41-shared.html">4.1 实验室</a><a href="#memory">设计记忆</a><a href="#guide">GPT 出图</a></nav>
+  <div class="inline actions"><button data-act="import" class="link">导入评价</button>
+  <a class="backup inline" href="/api/v5/backup" download><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1V10M4 6L8 10 12 6M2 10V14H14V10"/></svg>项目备份</a></div>
+</div></header>
+<input hidden type="file" id="packet" accept=".json,application/json"><input hidden type="file" id="picture" accept="image/png,image/jpeg,image/webp"><div class="wrap"><div id="message" role="status" hidden></div><main><p class="pad">正在读取项目记录…</p></main></div>
+<footer class="wrap row"><div>FormLab 5.0 <span> / </span> 工业设计工作台</div><div>评审草稿保存在本浏览器，提交后写入项目记忆。</div></footer>
+<div id="toast" role="status" hidden></div>
+<dialog id="zoom"><div class="row"><strong></strong><div class="inline"><button id="zoomFit" data-act="zoom-fit">原始大小</button><button data-act="close">关闭 ×</button></div></div><div class="scroll"></div></dialog>
+<dialog id="check"><h2></h2><p></p><div class="inline"><button data-act="cancel">取消</button><button data-act="confirm" class="primary">确认</button></div></dialog>
+</body></html>

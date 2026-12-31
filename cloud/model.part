@@ -1,0 +1,22 @@
+const core=link('v4/core'), journal=link('v41/journal');
+const {fit,validate}=link('v41/learning'), {plan,summary}=link('v5/plan');
+const {derive,options,names,themes,compareValue}=link('v41/derive');
+const {normalize,impact}=link('v5/review'), legacy=link('v5/legacy');
+const {project,prior:early,layers}=core;
+const seedRounds=journal.collect(journal.fresh()).rounds;
+function history(votes=[]){
+ const all=new Map(seedRounds.map(v=>[v.id,v]));
+ for(const v of votes){
+  const {review,...row}=v;
+  all.set(row.id,row);
+ }
+ return [...all.values()];
+}
+function memory(votes=[],version=0){
+ const rounds=history(votes),stats=summary(rounds);
+ const notes=rounds.flatMap(r=>r.transfers.map(t=>({...t,source:r.source}))).reverse();
+ return {...stats,notes,version,earlyRatings:early.seeds.length,earlyNotes:early.marks.length,
+   early:early.marks.map(({text,round})=>({text,round})),legacyKeys:legacy.keys};
+}
+return {history,memory,plan,summary,normalize,impact,project,layers,importLegacy:legacy.importLegacy,derive,
+ seedRounds,early,validate,options,names,themes,compareValue,legacyKeys:legacy.keys};

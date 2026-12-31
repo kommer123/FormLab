@@ -32,3 +32,23 @@ generated/
 !src/v32/baseline.json
 !src/v32/observations.json
 !src/v32/order.json
+
+# FormLab 5.0 application templates and documentation only.
+!src/v5/web/index.html
+!cloud/web/index.html
+!cloud/web/archive.html
+!docs/mcp.example.json
+!docs/openapi.example.json
+.wrangler/
+.dev.vars*
+wrangler.toml
+wrangler.jsonc
+*.sqlite-*
+*.db-*
+*.pem
+*.key
+*.png
+*.jpeg
+*.jpg
+*.webp
+*.bak
